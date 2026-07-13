@@ -58,4 +58,5 @@ npm run dev
 
 ## Author
 
-Shaurya
+- Shaurya
+- Shivam
